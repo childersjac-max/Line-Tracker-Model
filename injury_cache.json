@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T08:51:40.000325+00:00",
+  "timestamp": "2026-12-05T17:48:47.292785+00:00",
   "injuries": {
     "basketball_nba": [
       {
@@ -313,16 +313,6 @@
         "sport_key": "basketball_nba"
       },
       {
-        "player_name": "Johnny Furphy",
-        "team": "",
-        "position": "G",
-        "status": "out",
-        "injury_type": "out",
-        "is_major": 1.0,
-        "is_key_pos": true,
-        "sport_key": "basketball_nba"
-      },
-      {
         "player_name": "Ben Sheppard",
         "team": "",
         "position": "G",
@@ -583,6 +573,16 @@
         "sport_key": "basketball_nba"
       },
       {
+        "player_name": "Jaden Akins",
+        "team": "",
+        "position": "G",
+        "status": "day-to-day",
+        "injury_type": "day-to-day",
+        "is_major": 1.0,
+        "is_key_pos": true,
+        "sport_key": "basketball_nba"
+      },
+      {
         "player_name": "Andre Drummond",
         "team": "",
         "position": "C",
@@ -673,7 +673,7 @@
         "sport_key": "basketball_nba"
       },
       {
-        "player_name": "Paolo Banchero",
+        "player_name": "Izaiyah Nelson",
         "team": "",
         "position": "F",
         "status": "out",
@@ -683,7 +683,7 @@
         "sport_key": "basketball_nba"
       },
       {
-        "player_name": "Izaiyah Nelson",
+        "player_name": "Noah Penda",
         "team": "",
         "position": "F",
         "status": "out",
@@ -703,7 +703,7 @@
         "sport_key": "basketball_nba"
       },
       {
-        "player_name": "Noah Penda",
+        "player_name": "Paolo Banchero",
         "team": "",
         "position": "F",
         "status": "out",
@@ -2487,32 +2487,12 @@
     ],
     "icehockey_nhl": [
       {
-        "player_name": "Roger McQueen",
-        "team": "",
-        "position": "C",
-        "status": "out",
-        "injury_type": "out",
-        "is_major": 1.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
         "player_name": "A.J. Greer",
         "team": "",
         "position": "LW",
         "status": "injured reserve",
         "injury_type": "Injured Reserve",
         "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
-        "player_name": "Casey Mittelstadt",
-        "team": "",
-        "position": "C",
-        "status": "day-to-day",
-        "injury_type": "day-to-day",
-        "is_major": 1.0,
         "is_key_pos": true,
         "sport_key": "icehockey_nhl"
       },
@@ -2607,21 +2587,21 @@
         "sport_key": "icehockey_nhl"
       },
       {
-        "player_name": "Nikolaj Ehlers",
+        "player_name": "Andrei Svechnikov",
         "team": "",
         "position": "LW",
-        "status": "day-to-day",
-        "injury_type": "day-to-day",
+        "status": "out",
+        "injury_type": "out",
         "is_major": 1.0,
         "is_key_pos": true,
         "sport_key": "icehockey_nhl"
       },
       {
-        "player_name": "Andrei Svechnikov",
+        "player_name": "Nikolaj Ehlers",
         "team": "",
         "position": "LW",
-        "status": "day-to-day",
-        "injury_type": "day-to-day",
+        "status": "out",
+        "injury_type": "out",
         "is_major": 1.0,
         "is_key_pos": true,
         "sport_key": "icehockey_nhl"
@@ -2713,16 +2693,6 @@
         "status": "injured reserve",
         "injury_type": "Injured Reserve",
         "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
-        "player_name": "Denton Mateychuk",
-        "team": "",
-        "position": "D",
-        "status": "day-to-day",
-        "injury_type": "day-to-day",
-        "is_major": 1.0,
         "is_key_pos": true,
         "sport_key": "icehockey_nhl"
       },
@@ -2820,9 +2790,9 @@
         "player_name": "Zach Hyman",
         "team": "",
         "position": "LW",
-        "status": "out",
-        "injury_type": "out",
-        "is_major": 1.0,
+        "status": "injured reserve",
+        "injury_type": "Injured Reserve",
+        "is_major": 0.0,
         "is_key_pos": true,
         "sport_key": "icehockey_nhl"
       },
@@ -3147,6 +3117,16 @@
         "sport_key": "icehockey_nhl"
       },
       {
+        "player_name": "Noel Acciari",
+        "team": "",
+        "position": "C",
+        "status": "out",
+        "injury_type": "out",
+        "is_major": 1.0,
+        "is_key_pos": true,
+        "sport_key": "icehockey_nhl"
+      },
+      {
         "player_name": "Nikita Grebenkin",
         "team": "",
         "position": "RW",
@@ -3270,8 +3250,8 @@
         "player_name": "Pavel Buchnevich",
         "team": "",
         "position": "LW",
-        "status": "out",
-        "injury_type": "out",
+        "status": "day-to-day",
+        "injury_type": "day-to-day",
         "is_major": 1.0,
         "is_key_pos": true,
         "sport_key": "icehockey_nhl"
@@ -3307,47 +3287,27 @@
         "sport_key": "icehockey_nhl"
       },
       {
-        "player_name": "Nikita Kucherov",
-        "team": "",
-        "position": "RW",
-        "status": "day-to-day",
-        "injury_type": "day-to-day",
-        "is_major": 1.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
-        "player_name": "Anthony Cirelli",
-        "team": "",
-        "position": "C",
-        "status": "day-to-day",
-        "injury_type": "day-to-day",
-        "is_major": 1.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
-        "player_name": "Brandon Hagel",
-        "team": "",
-        "position": "LW",
-        "status": "day-to-day",
-        "injury_type": "day-to-day",
-        "is_major": 1.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
         "player_name": "Sam O'Reilly",
         "team": "",
         "position": "RW",
-        "status": "day-to-day",
-        "injury_type": "day-to-day",
+        "status": "out",
+        "injury_type": "out",
         "is_major": 1.0,
         "is_key_pos": true,
         "sport_key": "icehockey_nhl"
       },
       {
-        "player_name": "Erik Cernak",
+        "player_name": "Nikita Kucherov",
+        "team": "",
+        "position": "RW",
+        "status": "out",
+        "injury_type": "out",
+        "is_major": 1.0,
+        "is_key_pos": true,
+        "sport_key": "icehockey_nhl"
+      },
+      {
+        "player_name": "Victor Hedman",
         "team": "",
         "position": "D",
         "status": "injured reserve",
@@ -3357,7 +3317,27 @@
         "sport_key": "icehockey_nhl"
       },
       {
-        "player_name": "Victor Hedman",
+        "player_name": "Anthony Cirelli",
+        "team": "",
+        "position": "C",
+        "status": "out",
+        "injury_type": "out",
+        "is_major": 1.0,
+        "is_key_pos": true,
+        "sport_key": "icehockey_nhl"
+      },
+      {
+        "player_name": "Brandon Hagel",
+        "team": "",
+        "position": "LW",
+        "status": "injured reserve",
+        "injury_type": "Injured Reserve",
+        "is_major": 0.0,
+        "is_key_pos": true,
+        "sport_key": "icehockey_nhl"
+      },
+      {
+        "player_name": "Erik Cernak",
         "team": "",
         "position": "D",
         "status": "injured reserve",
@@ -3383,6 +3363,16 @@
         "status": "injured reserve",
         "injury_type": "Injured Reserve",
         "is_major": 0.0,
+        "is_key_pos": true,
+        "sport_key": "icehockey_nhl"
+      },
+      {
+        "player_name": "Gavin McKenna",
+        "team": "",
+        "position": "LW",
+        "status": "day-to-day",
+        "injury_type": "day-to-day",
+        "is_major": 1.0,
         "is_key_pos": true,
         "sport_key": "icehockey_nhl"
       },
@@ -5439,6 +5429,16 @@
         "sport_key": "americanfootball_nfl"
       },
       {
+        "player_name": "Deshaun Watson",
+        "team": "",
+        "position": "QB",
+        "status": "injured reserve",
+        "injury_type": "Injured Reserve",
+        "is_major": 0.0,
+        "is_key_pos": true,
+        "sport_key": "americanfootball_nfl"
+      },
+      {
         "player_name": "Mason Graham",
         "team": "",
         "position": "DT",
@@ -5536,16 +5536,6 @@
         "injury_type": "active",
         "is_major": 0.0,
         "is_key_pos": false,
-        "sport_key": "americanfootball_nfl"
-      },
-      {
-        "player_name": "Deshaun Watson",
-        "team": "",
-        "position": "QB",
-        "status": "injured reserve",
-        "injury_type": "Injured Reserve",
-        "is_major": 0.0,
-        "is_key_pos": true,
         "sport_key": "americanfootball_nfl"
       },
       {
@@ -6689,6 +6679,16 @@
         "sport_key": "americanfootball_nfl"
       },
       {
+        "player_name": "Marvin Harrison Jr.",
+        "team": "",
+        "position": "WR",
+        "status": "questionable",
+        "injury_type": "questionable",
+        "is_major": 0.5,
+        "is_key_pos": true,
+        "sport_key": "americanfootball_nfl"
+      },
+      {
         "player_name": "Jake Hansen",
         "team": "",
         "position": "LB",
@@ -6785,16 +6785,6 @@
         "status": "active",
         "injury_type": "active",
         "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "americanfootball_nfl"
-      },
-      {
-        "player_name": "Marvin Harrison Jr.",
-        "team": "",
-        "position": "WR",
-        "status": "questionable",
-        "injury_type": "questionable",
-        "is_major": 0.5,
         "is_key_pos": true,
         "sport_key": "americanfootball_nfl"
       },
@@ -7189,6 +7179,16 @@
         "sport_key": "americanfootball_nfl"
       },
       {
+        "player_name": "Jessie Bates III",
+        "team": "",
+        "position": "S",
+        "status": "active",
+        "injury_type": "active",
+        "is_major": 0.0,
+        "is_key_pos": false,
+        "sport_key": "americanfootball_nfl"
+      },
+      {
         "player_name": "Walker Little",
         "team": "",
         "position": "OT",
@@ -7426,16 +7426,6 @@
         "injury_type": "active",
         "is_major": 0.0,
         "is_key_pos": false,
-        "sport_key": "americanfootball_nfl"
-      },
-      {
-        "player_name": "Travis Hunter",
-        "team": "",
-        "position": "WR",
-        "status": "active",
-        "injury_type": "active",
-        "is_major": 0.0,
-        "is_key_pos": true,
         "sport_key": "americanfootball_nfl"
       },
       {
@@ -10689,6 +10679,16 @@
         "sport_key": "americanfootball_nfl"
       },
       {
+        "player_name": "Tory Horton",
+        "team": "",
+        "position": "WR",
+        "status": "active",
+        "injury_type": "active",
+        "is_major": 0.0,
+        "is_key_pos": true,
+        "sport_key": "americanfootball_nfl"
+      },
+      {
         "player_name": "Abraham Lucas",
         "team": "",
         "position": "OT",
@@ -10856,16 +10856,6 @@
         "injury_type": "active",
         "is_major": 0.0,
         "is_key_pos": false,
-        "sport_key": "americanfootball_nfl"
-      },
-      {
-        "player_name": "Tory Horton",
-        "team": "",
-        "position": "WR",
-        "status": "active",
-        "injury_type": "active",
-        "is_major": 0.0,
-        "is_key_pos": true,
         "sport_key": "americanfootball_nfl"
       },
       {
