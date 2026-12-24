@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T03:36:09.993211+00:00",
+  "timestamp": "2026-12-24T11:13:36.298460+00:00",
   "injuries": {
     "basketball_nba": [
       {
@@ -418,6 +418,16 @@
         "position": "G",
         "status": "out",
         "injury_type": "out",
+        "is_major": 1.0,
+        "is_key_pos": true,
+        "sport_key": "basketball_nba"
+      },
+      {
+        "player_name": "Luka Doncic",
+        "team": "",
+        "position": "G",
+        "status": "day-to-day",
+        "injury_type": "day-to-day",
         "is_major": 1.0,
         "is_key_pos": true,
         "sport_key": "basketball_nba"
@@ -2667,16 +2677,6 @@
         "sport_key": "icehockey_nhl"
       },
       {
-        "player_name": "Matt Grzelcyk",
-        "team": "",
-        "position": "D",
-        "status": "injured reserve",
-        "injury_type": "Injured Reserve",
-        "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
         "player_name": "Zayne Parekh",
         "team": "",
         "position": "D",
@@ -2937,16 +2937,6 @@
         "sport_key": "icehockey_nhl"
       },
       {
-        "player_name": "Jonah Gadjovich",
-        "team": "",
-        "position": "LW",
-        "status": "injured reserve",
-        "injury_type": "Injured Reserve",
-        "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
         "player_name": "Kevin Fiala",
         "team": "",
         "position": "LW",
@@ -3077,27 +3067,7 @@
         "sport_key": "icehockey_nhl"
       },
       {
-        "player_name": "Alexander Romanov",
-        "team": "",
-        "position": "D",
-        "status": "injured reserve",
-        "injury_type": "Injured Reserve",
-        "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
         "player_name": "Eeli Tolvanen",
-        "team": "",
-        "position": "RW",
-        "status": "injured reserve",
-        "injury_type": "Injured Reserve",
-        "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
-        "player_name": "Oliver Bjorkstrand",
         "team": "",
         "position": "RW",
         "status": "injured reserve",
@@ -3110,26 +3080,6 @@
         "player_name": "Alberts Smits",
         "team": "",
         "position": "D",
-        "status": "injured reserve",
-        "injury_type": "Injured Reserve",
-        "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
-        "player_name": "Joe Veleno",
-        "team": "",
-        "position": "C",
-        "status": "injured reserve",
-        "injury_type": "Injured Reserve",
-        "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
-        "player_name": "Igor Shesterkin",
-        "team": "",
-        "position": "G",
         "status": "injured reserve",
         "injury_type": "Injured Reserve",
         "is_major": 0.0,
@@ -3190,16 +3140,6 @@
         "player_name": "Dan Vladar",
         "team": "",
         "position": "G",
-        "status": "injured reserve",
-        "injury_type": "Injured Reserve",
-        "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
-        "player_name": "Nikita Grebenkin",
-        "team": "",
-        "position": "RW",
         "status": "injured reserve",
         "injury_type": "Injured Reserve",
         "is_major": 0.0,
@@ -3268,16 +3208,6 @@
       },
       {
         "player_name": "Trevor van Riemsdyk",
-        "team": "",
-        "position": "D",
-        "status": "injured reserve",
-        "injury_type": "Injured Reserve",
-        "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
-        "player_name": "Ryan Graves",
         "team": "",
         "position": "D",
         "status": "injured reserve",
@@ -3377,16 +3307,6 @@
         "sport_key": "icehockey_nhl"
       },
       {
-        "player_name": "Torey Krug",
-        "team": "",
-        "position": "D",
-        "status": "injured reserve",
-        "injury_type": "Injured Reserve",
-        "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
         "player_name": "Brandon Hagel",
         "team": "",
         "position": "LW",
@@ -3447,29 +3367,9 @@
         "sport_key": "icehockey_nhl"
       },
       {
-        "player_name": "Miles Wood",
-        "team": "",
-        "position": "LW",
-        "status": "injured reserve",
-        "injury_type": "Injured Reserve",
-        "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
         "player_name": "Marshall Rifai",
         "team": "",
         "position": "D",
-        "status": "injured reserve",
-        "injury_type": "Injured Reserve",
-        "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
-        "player_name": "Max Domi",
-        "team": "",
-        "position": "C",
         "status": "injured reserve",
         "injury_type": "Injured Reserve",
         "is_major": 0.0,
@@ -3577,16 +3477,6 @@
         "sport_key": "icehockey_nhl"
       },
       {
-        "player_name": "Thatcher Demko",
-        "team": "",
-        "position": "G",
-        "status": "injured reserve",
-        "injury_type": "Injured Reserve",
-        "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
         "player_name": "Rasmus Andersson",
         "team": "",
         "position": "D",
@@ -3670,16 +3560,6 @@
         "player_name": "Dylan DeMelo",
         "team": "",
         "position": "D",
-        "status": "injured reserve",
-        "injury_type": "Injured Reserve",
-        "is_major": 0.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
-        "player_name": "Nick Bjugstad",
-        "team": "",
-        "position": "C",
         "status": "injured reserve",
         "injury_type": "Injured Reserve",
         "is_major": 0.0,
@@ -5219,9 +5099,9 @@
         "sport_key": "americanfootball_nfl"
       },
       {
-        "player_name": "Chase Brown",
+        "player_name": "Joe Burrow",
         "team": "",
-        "position": "RB",
+        "position": "QB",
         "status": "questionable",
         "injury_type": "questionable",
         "is_major": 0.5,
@@ -5229,9 +5109,9 @@
         "sport_key": "americanfootball_nfl"
       },
       {
-        "player_name": "Joe Burrow",
+        "player_name": "Chase Brown",
         "team": "",
-        "position": "QB",
+        "position": "RB",
         "status": "questionable",
         "injury_type": "questionable",
         "is_major": 0.5,
