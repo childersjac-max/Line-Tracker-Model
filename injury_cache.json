@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T09:31:35.926163+00:00",
+  "timestamp": "2027-01-02T16:48:32.204874+00:00",
   "injuries": {
     "basketball_nba": [
       {
@@ -158,6 +158,16 @@
         "position": "F",
         "status": "out",
         "injury_type": "out",
+        "is_major": 1.0,
+        "is_key_pos": true,
+        "sport_key": "basketball_nba"
+      },
+      {
+        "player_name": "Craig Porter Jr.",
+        "team": "",
+        "position": "G",
+        "status": "day-to-day",
+        "injury_type": "day-to-day",
         "is_major": 1.0,
         "is_key_pos": true,
         "sport_key": "basketball_nba"
@@ -473,9 +483,9 @@
         "sport_key": "basketball_nba"
       },
       {
-        "player_name": "Baba Miller",
+        "player_name": "Jalen Pickett",
         "team": "",
-        "position": "F",
+        "position": "G",
         "status": "day-to-day",
         "injury_type": "day-to-day",
         "is_major": 1.0,
@@ -483,9 +493,9 @@
         "sport_key": "basketball_nba"
       },
       {
-        "player_name": "Jalen Pickett",
+        "player_name": "Baba Miller",
         "team": "",
-        "position": "G",
+        "position": "F",
         "status": "day-to-day",
         "injury_type": "day-to-day",
         "is_major": 1.0,
@@ -3247,6 +3257,16 @@
         "sport_key": "icehockey_nhl"
       },
       {
+        "player_name": "Ryan O'Reilly",
+        "team": "",
+        "position": "C",
+        "status": "day-to-day",
+        "injury_type": "day-to-day",
+        "is_major": 1.0,
+        "is_key_pos": true,
+        "sport_key": "icehockey_nhl"
+      },
+      {
         "player_name": "Anthony Mantha",
         "team": "",
         "position": "RW",
@@ -3327,16 +3347,6 @@
         "sport_key": "icehockey_nhl"
       },
       {
-        "player_name": "Mitchell Chaffee",
-        "team": "",
-        "position": "RW",
-        "status": "out",
-        "injury_type": "out",
-        "is_major": 1.0,
-        "is_key_pos": true,
-        "sport_key": "icehockey_nhl"
-      },
-      {
         "player_name": "Anthony Duclair",
         "team": "",
         "position": "LW",
@@ -3363,6 +3373,16 @@
         "status": "injured reserve",
         "injury_type": "Injured Reserve",
         "is_major": 0.0,
+        "is_key_pos": true,
+        "sport_key": "icehockey_nhl"
+      },
+      {
+        "player_name": "Pavel Dorofeyev",
+        "team": "",
+        "position": "RW",
+        "status": "day-to-day",
+        "injury_type": "day-to-day",
+        "is_major": 1.0,
         "is_key_pos": true,
         "sport_key": "icehockey_nhl"
       },
@@ -3470,8 +3490,8 @@
         "player_name": "Evgeni Malkin",
         "team": "",
         "position": "C",
-        "status": "out",
-        "injury_type": "out",
+        "status": "day-to-day",
+        "injury_type": "day-to-day",
         "is_major": 1.0,
         "is_key_pos": true,
         "sport_key": "icehockey_nhl"
@@ -4159,6 +4179,16 @@
         "sport_key": "americanfootball_nfl"
       },
       {
+        "player_name": "Brian Robinson Jr.",
+        "team": "",
+        "position": "RB",
+        "status": "active",
+        "injury_type": "active",
+        "is_major": 0.0,
+        "is_key_pos": true,
+        "sport_key": "americanfootball_nfl"
+      },
+      {
         "player_name": "Zach Harrison",
         "team": "",
         "position": "DE",
@@ -4396,16 +4426,6 @@
         "injury_type": "active",
         "is_major": 0.0,
         "is_key_pos": false,
-        "sport_key": "americanfootball_nfl"
-      },
-      {
-        "player_name": "Jahan Dotson",
-        "team": "",
-        "position": "WR",
-        "status": "active",
-        "injury_type": "active",
-        "is_major": 0.0,
-        "is_key_pos": true,
         "sport_key": "americanfootball_nfl"
       },
       {
@@ -5909,6 +5929,16 @@
         "sport_key": "americanfootball_nfl"
       },
       {
+        "player_name": "George Pickens",
+        "team": "",
+        "position": "WR",
+        "status": "active",
+        "injury_type": "active",
+        "is_major": 0.0,
+        "is_key_pos": true,
+        "sport_key": "americanfootball_nfl"
+      },
+      {
         "player_name": "Tyler Guyton",
         "team": "",
         "position": "OT",
@@ -6046,16 +6076,6 @@
         "injury_type": "active",
         "is_major": 0.0,
         "is_key_pos": false,
-        "sport_key": "americanfootball_nfl"
-      },
-      {
-        "player_name": "George Pickens",
-        "team": "",
-        "position": "WR",
-        "status": "active",
-        "injury_type": "active",
-        "is_major": 0.0,
-        "is_key_pos": true,
         "sport_key": "americanfootball_nfl"
       },
       {
